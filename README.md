@@ -9,7 +9,7 @@
 ![Period](https://img.shields.io/badge/Data-2024--2025-0D9488?style=for-the-badge)
 ![Pages](https://img.shields.io/badge/Pages-7-7C3AED?style=for-the-badge)
 
-[Overview](#-project-overview) • [Pages](#️-dashboard-pages) • [Insights](#-key-insights) • [Actions](#-recommendations) • [Preview](#-preview)
+[Overview](#-project-overview) • [Pages](#️-dashboard-pages) • [Insights](#-key-insights) • [Actions](#-recommendations)
 
 </div>
 
@@ -99,16 +99,6 @@ This Power BI dashboard studies UrbanKart's performance across sales, products, 
 ## 📊 Data Visualization
 
 KPI cards, column and line charts, bar charts, a donut chart, tables, insight boxes and page navigation buttons.
-
-## 📸 Preview
-
-| Overview | Sales & Target |
-|:---:|:---:|
-| ![Overview](images/overview.png) | ![Sales](images/sales.png) |
-
-| Products | Business Insights |
-|:---:|:---:|
-| ![Products](images/products.png) | ![Insights](images/insights.png) |
 
 ---
 
